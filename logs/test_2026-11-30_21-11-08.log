@@ -1,0 +1,12 @@
+2026-11-30 21:11:08,115-INFO-conftest-Start browser
+2026-11-30 21:11:12,880-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:54893
+2026-11-30 21:11:13,250-DEBUG-urllib3.connectionpool-http://localhost:54893 "POST /session HTTP/1.1" 200 0
+2026-11-30 21:11:13,251-DEBUG-urllib3.connectionpool-http://localhost:54893 "POST /session/13576f3aa4cfad04ac5c6bbdd32b581f/timeouts HTTP/1.1" 200 0
+2026-11-30 21:11:13,272-DEBUG-urllib3.connectionpool-http://localhost:54893 "POST /session/13576f3aa4cfad04ac5c6bbdd32b581f/window/maximize HTTP/1.1" 200 0
+2026-11-30 21:11:14,066-DEBUG-urllib3.connectionpool-http://localhost:54893 "POST /session/13576f3aa4cfad04ac5c6bbdd32b581f/url HTTP/1.1" 200 0
+2026-11-30 21:11:14,144-INFO-conftest-Start browser
+2026-11-30 21:11:14,227-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:56165
+2026-11-30 21:11:14,488-DEBUG-urllib3.connectionpool-http://localhost:56165 "POST /session HTTP/1.1" 200 0
+2026-11-30 21:11:14,488-DEBUG-urllib3.connectionpool-http://localhost:56165 "POST /session/8e278c94770c2ae104934acce0a55596/timeouts HTTP/1.1" 200 0
+2026-11-30 21:11:14,516-DEBUG-urllib3.connectionpool-http://localhost:56165 "POST /session/8e278c94770c2ae104934acce0a55596/window/maximize HTTP/1.1" 200 0
+2026-11-30 21:11:15,184-DEBUG-urllib3.connectionpool-http://localhost:56165 "POST /session/8e278c94770c2ae104934acce0a55596/url HTTP/1.1" 200 0

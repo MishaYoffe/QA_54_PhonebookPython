@@ -1,6 +1,6 @@
 from pages.login_page import LoginPage
 
-from tests.test_edit_contact import logging
+import logging
 
 
 

@@ -17,7 +17,7 @@ def create_contact():
         description=fake.sentence(nb_words=2))
 
 
-def test_edit_contact_name_field(authenticated):
+def test_edit_contact_name_field(authenticated, new_phone=None):
     logging.info("test_edit_contact_phone_field")
 
     contact_page = ContactPage(authenticated)
