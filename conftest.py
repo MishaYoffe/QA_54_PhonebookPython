@@ -2,6 +2,7 @@ from datetime import datetime
 import re
 from pathlib import Path
 
+import allure
 import pytest
 import logging
 from selenium import webdriver
@@ -19,10 +20,34 @@ configure_logger()
 logger = logging.getLogger(__name__)
 SCREENSHOTS_DIR = Path(__file__).parent / "screenshots"
 
+def pytest_addoption(parser):
+
+    parser.addoption(
+
+    "--browser",
+
+    action="store",
+
+    default="chrome",
+
+    choices=["chrome", "firefox"],
+
+    help="browser to run tests on Chrome or Firefox"
+
+    )
+
+
 
 @pytest.fixture
-def driver():
+def driver(request, item=None, report=None):
+    browser_name = request.config.getoption("browser").lower()
     logger.info("Start browser")
+    if browser_name == "chrome":
+        driver = webdriver.Chrome()
+    elif browser_name == "firefox":
+        driver = webdriver.Firefox()
+    else:
+        raise Exception(f"Browser_name:{browser_name}")
 
     driver = webdriver.Chrome()
     driver.implicitly_wait(10)
@@ -34,17 +59,6 @@ def driver():
     logger.info("End browser")
 
     driver.quit()
-
-
-
-@pytest.hookimpl(hookwrapper=True)
-
-def pytest_runtest_makereport(item,call):
-
-    outcome=yield
-
-    report=outcome.get_result()
-
     setattr(item,"report"+report.when,report)
 
 
@@ -75,6 +89,11 @@ def save_screenshot(request, driver):
 
     if driver.save_screenshot(str(screenshot_path)):
         logger.info("Screenshot saved: %s", screenshot_path)
+        allure.attach.file(
+            str(screenshot_path),
+            name="screenshot",
+            attachment_type=allure.attachment_type.PNG
+        )
 
 
 

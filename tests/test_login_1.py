@@ -1,3 +1,5 @@
+import allure
+
 from pages.login_page import LoginPage
 from pages.registration_page import RegistrationPage
 
@@ -5,6 +7,15 @@ VALID_EMAIL = "manuel@gmail.com"
 VALID_PASSWORD = "Manuel12345$"
 INVALID_EMAIL = "manuelgmail.com"
 INVALID_PASSWORD = "Manuel12345"
+
+
+@allure.title("LOGIN TEST")
+
+@allure.description("User with valid data login SUCCESS")
+
+@allure.feature("LOGIN")
+
+@allure.story("LOGIN STORY")
 
 def test_valid_login_success(driver):
     login_page = LoginPage(driver)

@@ -1,4 +1,7 @@
 import logging
+
+import allure
+
 from models.contact import Contact
 from pages.add_contact_page import ContactPage
 from pages.contacts_page import ContactsPage
@@ -16,6 +19,8 @@ def create_contact():
         address=fake.street_address(),
         description=fake.sentence(nb_words=2))
 
+
+@allure.title("TEST edit")
 
 def test_edit_contact_name_field(authenticated, new_phone=None):
     logging.info("test_edit_contact_phone_field")

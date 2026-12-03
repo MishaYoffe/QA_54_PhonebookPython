@@ -1,0 +1,7 @@
+2026-12-03 19:53:44,327-INFO-conftest-Start browser
+2026-12-03 19:53:45,419-INFO-pages.login_page-Opening Login form
+2026-12-03 19:53:45,572-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-03 19:53:45,660-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel987@gmail.com
+2026-12-03 19:53:45,725-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-03 19:53:45,766-INFO-pages.base_page-Click on ('css selector', "button[name='login']")
+2026-12-03 19:53:46,777-INFO-conftest-End browser
