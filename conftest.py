@@ -2,21 +2,19 @@ from datetime import datetime
 import re
 from pathlib import Path
 
-from selenium import webdriver
-from selenium.webdriver.chrome.options import Options
-
 import allure
 import pytest
 import logging
 from selenium import webdriver
-from selenium.webdriver.chrome import options
+#from selenium.webdriver.chrome import options
 from selenium.webdriver.support.event_firing_webdriver import EventFiringWebDriver
 
 from pages.add_contact_page import ContactPage
 from pages.contacts_page import ContactsPage
 from pages.login_page import LoginPage
-from tests.test_edit_contact import create_contact
-from tests.test_login import VALID_EMAIL, VALID_PASSWORD
+#from tests.test_edit_contact import create_contact
+#from tests.test_login import VALID_EMAIL, VALID_PASSWORD
+from utils.test_data import VALID_EMAIL, VALID_PASSWORD
 from utils.logger_config import configure_logger
 from utils.selenium_listener import EventSeleniumListener
 
@@ -52,49 +50,92 @@ def pytest_addoption(parser):
 
 
 
+#@pytest.fixture
+# def driver(request, item=None, report=None):
+#     browser_name = request.config.getoption("--browser").lower()
+#
+#     headless = request.config.getoption("--headless")
+#
+#     logger.info("Start browser")
+#
+#     if browser_name == "chrome":
+#
+#         options = webdriver.ChromeOptions()
+#
+#         if headless:
+#             options.add_argument("--headless=new")
+#
+#         driver = webdriver.Chrome(options=options)
+#
+#     elif browser_name == "firefox":
+#
+#         options = webdriver.FirefoxOptions()
+#
+#         if headless:
+#             options.add_argument("--headless")
+#
+#         driver = webdriver.Firefox(options=options)
+#
+#     else:
+#
+#         raise Exception(f"Browser_name:{browser_name}")
+#
+#
+#
+#     driver = webdriver.Chrome()
+#     driver.implicitly_wait(10)
+#     driver.maximize_window()
+#
+#     driver.get("https://telranedu.pages.dev")
+#
+#     yield EventFiringWebDriver(driver, EventSeleniumListener())
+#     logger.info("End browser")
+#
+#     driver.quit()
+#     #setattr(item,"report"+report.when,report)
+
+
+
 @pytest.fixture
-def driver(request, item=None, report=None):
+def driver(request):
     browser_name = request.config.getoption("--browser").lower()
-
     headless = request.config.getoption("--headless")
-
     logger.info("Start browser")
 
     if browser_name == "chrome":
-
         options = webdriver.ChromeOptions()
-
         if headless:
             options.add_argument("--headless=new")
-
-        driver = webdriver.Chrome(options=options)
-
+            options.add_argument("--no-sandbox")
+            options.add_argument("--disable-dev-shm-usage")
+            options.add_argument("--window-size=1920,1080")
+        drv = webdriver.Chrome(options=options)
     elif browser_name == "firefox":
-
         options = webdriver.FirefoxOptions()
-
         if headless:
             options.add_argument("--headless")
-
-        driver = webdriver.Firefox(options=options)
-
+        drv = webdriver.Firefox(options=options)
     else:
+        raise Exception(f"Browser_name: {browser_name}")
 
-        raise Exception(f"Browser_name:{browser_name}")
+    drv.implicitly_wait(10)
+    drv.maximize_window()
+    drv.get("https://telranedu.pages.dev")
 
+    yield EventFiringWebDriver(drv, EventSeleniumListener())
 
-
-    driver = webdriver.Chrome()
-    driver.implicitly_wait(10)
-    driver.maximize_window()
-
-    driver.get("https://telranedu.pages.dev")
-
-    yield EventFiringWebDriver(driver, EventSeleniumListener())
     logger.info("End browser")
+    drv.quit()
 
-    driver.quit()
-    setattr(item,"report"+report.when,report)
+
+@pytest.hookimpl(hookwrapper=True)
+def pytest_runtest_makereport(item, call):
+    outcome = yield
+    rep = outcome.get_result()
+    setattr(item, "report_" + rep.when, rep)
+
+
+
 
 
 @pytest.fixture(autouse=True)
@@ -166,13 +207,8 @@ def ensure_min_contacts(authenticated):
 
 
 
-options = Options()
-options.add_argument("--headless=new")
-options.add_argument("--no-sandbox")
-options.add_argument("--disable-dev-shm-usage")
-options.add_argument("--window-size=1920,1080")
 
-driver = webdriver.Chrome(options=options)
+
 
 
 

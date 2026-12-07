@@ -2,6 +2,8 @@ from pages.login_page import LoginPage
 
 import logging
 
+from utils.test_data import VALID_EMAIL, VALID_PASSWORD
+
 
 
 
@@ -14,9 +16,9 @@ logger = logging.getLogger(__name__)
 
 
 
-VALID_EMAIL = "manuel@gmail.com"
+#VALID_EMAIL = "manuel@gmail.com"
 
-VALID_PASSWORD = "Manuel12345$"
+#VALID_PASSWORD = "Manuel12345$"
 
 INVALID_EMAIL = "manuelgmail.com"
 INVALID_PASSWORD = "Manuel123$5"

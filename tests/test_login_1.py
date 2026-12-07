@@ -2,9 +2,10 @@ import allure
 
 from pages.login_page import LoginPage
 from pages.registration_page import RegistrationPage
+from utils.test_data import VALID_EMAIL, VALID_PASSWORD
 
-VALID_EMAIL = "manuel@gmail.com"
-VALID_PASSWORD = "Manuel12345$"
+#VALID_EMAIL = "manuel@gmail.com"
+#VALID_PASSWORD = "Manuel12345$"
 INVALID_EMAIL = "manuelgmail.com"
 INVALID_PASSWORD = "Manuel12345"
 
