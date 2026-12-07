@@ -1,63 +1,38 @@
 name: UI Tests
 
-
-
 on:
-
-   workflow_dispatch:
-   schedule:
+  workflow_dispatch:
+  schedule:
     - cron: '*/5 * * * *'
-    #- cron: '0 8 * * 1-5'
-    #- cron: '*/5 8-17 * * *'
-
-
 
 jobs:
-
-   test-chrome:
-
+  test-chrome:
     runs-on: ubuntu-latest
 
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-
-   steps:
-
-      - uses: actions/checkout@v4
-
-
-
-      - uses: actions/setup-python@v5
-
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
+          python-version: '3.12'
 
-          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
 
-      - run: pip install -r requirements.txt
-
-
-
-      - run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
-
-
+      - name: Run tests
+        run: pytest tests/test_login.py --browser chrome --headless --alluredir=allure-results
 
       - name: Upload diagnostic (Chrome)
-
         if: always()
-
         uses: actions/upload-artifact@v4
-
         with:
-
           name: chrome-diagnostics
-
           path: |
-
             logs/
-
             screenshots/
-
             allure-results/
-
           if-no-files-found: ignore
 
 
