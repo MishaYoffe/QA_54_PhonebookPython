@@ -6,6 +6,7 @@ import allure
 import pytest
 import logging
 from selenium import webdriver
+from selenium.webdriver.chrome import options
 from selenium.webdriver.support.event_firing_webdriver import EventFiringWebDriver
 
 from pages.add_contact_page import ContactPage
@@ -36,18 +37,49 @@ def pytest_addoption(parser):
 
     )
 
+    parser.addoption(
+
+    "--headless",
+
+    action="store_true",
+
+    help="run browser in headless mode"
+
+    )
+
 
 
 @pytest.fixture
 def driver(request, item=None, report=None):
-    browser_name = request.config.getoption("browser").lower()
+    browser_name = request.config.getoption("--browser").lower()
+
+    headless = request.config.getoption("--headless")
+
     logger.info("Start browser")
+
     if browser_name == "chrome":
-        driver = webdriver.Chrome()
+
+        options = webdriver.ChromeOptions()
+
+        if headless:
+            options.add_argument("--headless=new")
+
+        driver = webdriver.Chrome(options=options)
+
     elif browser_name == "firefox":
-        driver = webdriver.Firefox()
+
+        options = webdriver.FirefoxOptions()
+
+        if headless:
+            options.add_argument("--headless")
+
+        driver = webdriver.Firefox(options=options)
+
     else:
+
         raise Exception(f"Browser_name:{browser_name}")
+
+
 
     driver = webdriver.Chrome()
     driver.implicitly_wait(10)
