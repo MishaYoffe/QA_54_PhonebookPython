@@ -1,4 +1,5 @@
-from selenium.common import TimeoutException
+#from selenium.common import TimeoutException
+from selenium.common.exceptions import TimeoutException, UnexpectedAlertPresentException
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions
 from selenium.webdriver.support.wait import WebDriverWait
@@ -35,13 +36,21 @@ class RegistrationPage(BasePage):
     #def is_sign_out_displayed(self):
        #return self.driver.find_element(*self.SIGN_OUT_BUTTON).is_displayed()
 
+    #def is_sign_out_displayed(self):
+        #try:
+            #WebDriverWait(self.driver, timeout=5).until(
+                #expected_conditions.visibility_of_element_located(self.SIGN_OUT_BUTTON))
+            #return True
+        #except TimeoutException:
+            #return False
+
     def is_sign_out_displayed(self):
-        try:
-            WebDriverWait(self.driver, timeout=5).until(
-                expected_conditions.visibility_of_element_located(self.SIGN_OUT_BUTTON))
-            return True
-        except TimeoutException:
-            return False
+            try:
+                WebDriverWait(self.driver, timeout=5).until(
+                    expected_conditions.visibility_of_element_located(self.SIGN_OUT_BUTTON))
+                return True
+            except (TimeoutException, UnexpectedAlertPresentException):
+                return False
 
     def get_alert_text(self):
         alert = WebDriverWait(self.driver,timeout=5).until(

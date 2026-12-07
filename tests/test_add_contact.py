@@ -12,7 +12,7 @@ from faker import Faker
 fake = Faker()
 logger = logging.getLogger(__name__)
 
-
+@pytest.mark.parametrize("phone", [fake.numerify("05#########")])
 def test_add_contact_success(authenticated, phone):
     logger.info(f"test_add_contact_success")
     contact_page = ContactPage(authenticated)
@@ -72,15 +72,7 @@ def test_add_contact_success_all_req_fields(authenticated):
     assert contact_page.contact_card_visible(contact.phone)
 
 
-@pytest.mark.parametrize(
-
-    "phone",
-    [
-        fake.numerify("05#########"),
-        ""
-    ]
-
-)
+@pytest.mark.parametrize("phone", ["123", "abcdefghij", ""])
 
 
 

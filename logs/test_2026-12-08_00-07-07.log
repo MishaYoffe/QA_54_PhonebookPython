@@ -1,0 +1,124 @@
+2026-12-08 00:07:07,107-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.address`.
+2026-12-08 00:07:07,107-DEBUG-faker.factory-Provider `faker.providers.address` has been localized to `en_US`.
+2026-12-08 00:07:07,107-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.automotive`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Provider `faker.providers.automotive` has been localized to `en_US`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.bank`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.barcode`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Provider `faker.providers.barcode` has been localized to `en_US`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.color`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Provider `faker.providers.color` has been localized to `en_US`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.company`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Provider `faker.providers.company` has been localized to `en_US`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2026-12-08 00:07:07,123-DEBUG-faker.factory-Provider `faker.providers.credit_card` has been localized to `en_US`.
+2026-12-08 00:07:07,139-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.currency`.
+2026-12-08 00:07:07,143-DEBUG-faker.factory-Provider `faker.providers.currency` has been localized to `en_US`.
+2026-12-08 00:07:07,145-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.date_time`.
+2026-12-08 00:07:07,147-DEBUG-faker.factory-Provider `faker.providers.date_time` has been localized to `en_US`.
+2026-12-08 00:07:07,149-DEBUG-faker.factory-Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:07:07,149-DEBUG-faker.factory-Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:07:07,149-DEBUG-faker.factory-Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:07:07,149-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.geo`.
+2026-12-08 00:07:07,149-DEBUG-faker.factory-Provider `faker.providers.geo` has been localized to `en_US`.
+2026-12-08 00:07:07,151-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.internet`.
+2026-12-08 00:07:07,153-DEBUG-faker.factory-Provider `faker.providers.internet` has been localized to `en_US`.
+2026-12-08 00:07:07,154-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.isbn`.
+2026-12-08 00:07:07,154-DEBUG-faker.factory-Provider `faker.providers.isbn` has been localized to `en_US`.
+2026-12-08 00:07:07,154-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.job`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Provider `faker.providers.job` has been localized to `en_US`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.lorem`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Provider `faker.providers.lorem` has been localized to `en_US`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.misc`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Provider `faker.providers.misc` has been localized to `en_US`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.passport`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Provider `faker.providers.passport` has been localized to `en_US`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.person`.
+2026-12-08 00:07:07,158-DEBUG-faker.factory-Provider `faker.providers.person` has been localized to `en_US`.
+2026-12-08 00:07:07,170-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2026-12-08 00:07:07,178-DEBUG-faker.factory-Provider `faker.providers.phone_number` has been localized to `en_US`.
+2026-12-08 00:07:07,178-DEBUG-faker.factory-Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:07:07,178-DEBUG-faker.factory-Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:07:07,178-DEBUG-faker.factory-Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:07:07,178-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.ssn`.
+2026-12-08 00:07:07,178-DEBUG-faker.factory-Provider `faker.providers.ssn` has been localized to `en_US`.
+2026-12-08 00:07:07,178-DEBUG-faker.factory-Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:07:07,178-INFO-conftest-Start browser
+2026-12-08 00:07:11,138-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:56119
+2026-12-08 00:07:11,415-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session HTTP/1.1" 200 0
+2026-12-08 00:07:11,415-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/timeouts HTTP/1.1" 200 0
+2026-12-08 00:07:11,469-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/window/maximize HTTP/1.1" 200 0
+2026-12-08 00:07:12,217-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/url HTTP/1.1" 200 0
+2026-12-08 00:07:12,217-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,228-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element HTTP/1.1" 200 0
+2026-12-08 00:07:12,228-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="f4236a034bf09e773b8e081b877875d4", element="f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.2")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,278-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element/f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.2/click HTTP/1.1" 200 0
+2026-12-08 00:07:12,278-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-08 00:07:12,278-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,278-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element HTTP/1.1" 200 0
+2026-12-08 00:07:12,278-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="f4236a034bf09e773b8e081b877875d4", element="f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,310-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element/f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.8/clear HTTP/1.1" 200 0
+2026-12-08 00:07:12,310-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,314-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element HTTP/1.1" 200 0
+2026-12-08 00:07:12,314-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="f4236a034bf09e773b8e081b877875d4", element="f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,372-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element/f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.8/value HTTP/1.1" 200 0
+2026-12-08 00:07:12,372-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel1796681227@gmail.com
+2026-12-08 00:07:12,372-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,378-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element HTTP/1.1" 200 0
+2026-12-08 00:07:12,378-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="f4236a034bf09e773b8e081b877875d4", element="f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,390-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element/f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.12/clear HTTP/1.1" 200 0
+2026-12-08 00:07:12,390-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,397-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element HTTP/1.1" 200 0
+2026-12-08 00:07:12,397-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="f4236a034bf09e773b8e081b877875d4", element="f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,436-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element/f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.12/value HTTP/1.1" 200 0
+2026-12-08 00:07:12,436-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-08 00:07:12,436-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=button[name='registration'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,443-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element HTTP/1.1" 200 0
+2026-12-08 00:07:12,443-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="f4236a034bf09e773b8e081b877875d4", element="f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.14")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:12,482-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element/f.9761C300FAD4DD157FCF621620F25F6B.d.18462FE370520CCD9A20D24455017F82.e.14/click HTTP/1.1" 200 0
+2026-12-08 00:07:12,482-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//*[text()='Sign Out'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="f4236a034bf09e773b8e081b877875d4")>
+2026-12-08 00:07:13,232-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/element HTTP/1.1" 200 0
+2026-12-08 00:07:13,239-DEBUG-urllib3.connectionpool-http://localhost:56119 "POST /session/f4236a034bf09e773b8e081b877875d4/execute/sync HTTP/1.1" 200 0
+2026-12-08 00:07:13,240-INFO-conftest-End browser
+2026-12-08 00:07:13,268-DEBUG-urllib3.connectionpool-http://localhost:56119 "DELETE /session/f4236a034bf09e773b8e081b877875d4 HTTP/1.1" 200 0
+2026-12-08 00:07:15,329-INFO-conftest-Start browser
+2026-12-08 00:07:15,407-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:51755
+2026-12-08 00:07:15,664-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session HTTP/1.1" 200 0
+2026-12-08 00:07:15,664-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/timeouts HTTP/1.1" 200 0
+2026-12-08 00:07:15,692-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/window/maximize HTTP/1.1" 200 0
+2026-12-08 00:07:16,387-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/url HTTP/1.1" 200 0
+2026-12-08 00:07:16,387-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,387-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element HTTP/1.1" 200 0
+2026-12-08 00:07:16,387-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="3837f0034069e5f9fb092bb9319d2e52", element="f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.2")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,433-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element/f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.2/click HTTP/1.1" 200 0
+2026-12-08 00:07:16,435-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-08 00:07:16,435-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,435-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element HTTP/1.1" 200 0
+2026-12-08 00:07:16,435-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="3837f0034069e5f9fb092bb9319d2e52", element="f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,458-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element/f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.8/clear HTTP/1.1" 200 0
+2026-12-08 00:07:16,458-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,460-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element HTTP/1.1" 200 0
+2026-12-08 00:07:16,460-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="3837f0034069e5f9fb092bb9319d2e52", element="f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.8")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,500-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element/f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.8/value HTTP/1.1" 200 0
+2026-12-08 00:07:16,500-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-12-08 00:07:16,500-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,507-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element HTTP/1.1" 200 0
+2026-12-08 00:07:16,507-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="3837f0034069e5f9fb092bb9319d2e52", element="f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,521-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element/f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.12/clear HTTP/1.1" 200 0
+2026-12-08 00:07:16,521-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,521-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element HTTP/1.1" 200 0
+2026-12-08 00:07:16,521-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="3837f0034069e5f9fb092bb9319d2e52", element="f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,562-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element/f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.12/value HTTP/1.1" 200 0
+2026-12-08 00:07:16,562-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-08 00:07:16,562-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=button[name='registration'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,569-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element HTTP/1.1" 200 0
+2026-12-08 00:07:16,569-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="3837f0034069e5f9fb092bb9319d2e52", element="f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.15")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="3837f0034069e5f9fb092bb9319d2e52")>
+2026-12-08 00:07:16,610-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/element/f.F3580FB69DF1A15107BC7E54CD134F62.d.4427D2626C929BCB3C5EFDFAF5D2A322.e.15/click HTTP/1.1" 200 0
+2026-12-08 00:07:16,613-DEBUG-urllib3.connectionpool-http://localhost:51755 "GET /session/3837f0034069e5f9fb092bb9319d2e52/alert/text HTTP/1.1" 404 0
+2026-12-08 00:07:17,116-DEBUG-urllib3.connectionpool-http://localhost:51755 "GET /session/3837f0034069e5f9fb092bb9319d2e52/alert/text HTTP/1.1" 404 0
+2026-12-08 00:07:17,617-DEBUG-urllib3.connectionpool-http://localhost:51755 "GET /session/3837f0034069e5f9fb092bb9319d2e52/alert/text HTTP/1.1" 200 0
+2026-12-08 00:07:17,617-DEBUG-urllib3.connectionpool-http://localhost:51755 "GET /session/3837f0034069e5f9fb092bb9319d2e52/alert/text HTTP/1.1" 200 0
+2026-12-08 00:07:17,617-DEBUG-urllib3.connectionpool-http://localhost:51755 "GET /session/3837f0034069e5f9fb092bb9319d2e52/alert/text HTTP/1.1" 200 0
+2026-12-08 00:07:17,621-DEBUG-urllib3.connectionpool-http://localhost:51755 "POST /session/3837f0034069e5f9fb092bb9319d2e52/alert/accept HTTP/1.1" 200 0
+2026-12-08 00:07:17,621-INFO-conftest-End browser
+2026-12-08 00:07:17,655-DEBUG-urllib3.connectionpool-http://localhost:51755 "DELETE /session/3837f0034069e5f9fb092bb9319d2e52 HTTP/1.1" 200 0

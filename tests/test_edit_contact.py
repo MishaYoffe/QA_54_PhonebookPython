@@ -7,7 +7,7 @@ from pages.add_contact_page import ContactPage
 from pages.contacts_page import ContactsPage
 from faker import Faker
 fake = Faker()
-logging = logging.getLogger(__name__)
+logger = logging.getLogger(__name__)
 
 
 def create_contact():

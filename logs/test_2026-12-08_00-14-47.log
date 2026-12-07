@@ -1,0 +1,85 @@
+2026-12-08 00:14:47,742-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.address`.
+2026-12-08 00:14:47,742-DEBUG-faker.factory-Provider `faker.providers.address` has been localized to `en_US`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.automotive`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Provider `faker.providers.automotive` has been localized to `en_US`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.bank`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.barcode`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Provider `faker.providers.barcode` has been localized to `en_US`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.color`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Provider `faker.providers.color` has been localized to `en_US`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.company`.
+2026-12-08 00:14:47,758-DEBUG-faker.factory-Provider `faker.providers.company` has been localized to `en_US`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.credit_card` has been localized to `en_US`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.currency`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.currency` has been localized to `en_US`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.date_time`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.date_time` has been localized to `en_US`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.geo`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.geo` has been localized to `en_US`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.internet`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.internet` has been localized to `en_US`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.isbn`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Provider `faker.providers.isbn` has been localized to `en_US`.
+2026-12-08 00:14:47,774-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.job`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Provider `faker.providers.job` has been localized to `en_US`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.lorem`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Provider `faker.providers.lorem` has been localized to `en_US`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.misc`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Provider `faker.providers.misc` has been localized to `en_US`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.passport`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Provider `faker.providers.passport` has been localized to `en_US`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.person`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Provider `faker.providers.person` has been localized to `en_US`.
+2026-12-08 00:14:47,790-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2026-12-08 00:14:47,806-DEBUG-faker.factory-Provider `faker.providers.phone_number` has been localized to `en_US`.
+2026-12-08 00:14:47,806-DEBUG-faker.factory-Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:14:47,806-DEBUG-faker.factory-Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:14:47,806-DEBUG-faker.factory-Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:14:47,806-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.ssn`.
+2026-12-08 00:14:47,806-DEBUG-faker.factory-Provider `faker.providers.ssn` has been localized to `en_US`.
+2026-12-08 00:14:47,806-DEBUG-faker.factory-Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:14:47,806-INFO-conftest-Start browser
+2026-12-08 00:14:47,885-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:49486
+2026-12-08 00:14:48,136-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session HTTP/1.1" 200 0
+2026-12-08 00:14:48,136-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/timeouts HTTP/1.1" 200 0
+2026-12-08 00:14:48,171-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/window/maximize HTTP/1.1" 200 0
+2026-12-08 00:14:48,746-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/url HTTP/1.1" 200 0
+2026-12-08 00:14:48,746-INFO-pages.login_page-Opening Login form
+2026-12-08 00:14:48,746-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,772-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element HTTP/1.1" 200 0
+2026-12-08 00:14:48,772-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="ab71c3289fa3dc265403125f937901f3", element="f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.2")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,883-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element/f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.2/click HTTP/1.1" 200 0
+2026-12-08 00:14:48,883-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-08 00:14:48,883-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,889-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element HTTP/1.1" 200 0
+2026-12-08 00:14:48,889-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="ab71c3289fa3dc265403125f937901f3", element="f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.9")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,902-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element/f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.9/clear HTTP/1.1" 200 0
+2026-12-08 00:14:48,902-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,909-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element HTTP/1.1" 200 0
+2026-12-08 00:14:48,909-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="ab71c3289fa3dc265403125f937901f3", element="f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.9")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,959-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element/f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.9/value HTTP/1.1" 200 0
+2026-12-08 00:14:48,959-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-12-08 00:14:48,959-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,966-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element HTTP/1.1" 200 0
+2026-12-08 00:14:48,966-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="ab71c3289fa3dc265403125f937901f3", element="f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,978-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element/f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.12/clear HTTP/1.1" 200 0
+2026-12-08 00:14:48,980-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:48,985-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element HTTP/1.1" 200 0
+2026-12-08 00:14:48,985-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="ab71c3289fa3dc265403125f937901f3", element="f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:49,014-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element/f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.12/value HTTP/1.1" 200 0
+2026-12-08 00:14:49,014-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-08 00:14:49,014-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=button[name='login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:49,020-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element HTTP/1.1" 200 0
+2026-12-08 00:14:49,020-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="ab71c3289fa3dc265403125f937901f3", element="f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.14")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="ab71c3289fa3dc265403125f937901f3")>
+2026-12-08 00:14:49,059-DEBUG-urllib3.connectionpool-http://localhost:49486 "POST /session/ab71c3289fa3dc265403125f937901f3/element/f.D00AE8B13965AABED3FCFE869EB71B6C.d.0FCCAC650DC7909C3C433AE612CC02CC.e.14/click HTTP/1.1" 200 0
+2026-12-08 00:14:49,059-INFO-pages.base_page-Click on ('css selector', "button[name='login']")
+2026-12-08 00:14:49,061-ERROR-conftest-Test failed: tests/test_add_contact.py::test_add_contact_success
+2026-12-08 00:14:49,156-DEBUG-urllib3.connectionpool-http://localhost:49486 "GET /session/ab71c3289fa3dc265403125f937901f3/screenshot HTTP/1.1" 200 0
+2026-12-08 00:14:49,156-INFO-conftest-Screenshot saved: C:\Users\97254\PycharmProjects\PythonProject\QA_54_PhonebookPython\screenshots\test_add_contact_success_2026-12-08_00-14-49.png
+2026-12-08 00:14:49,158-INFO-conftest-End browser
+2026-12-08 00:14:49,195-DEBUG-urllib3.connectionpool-http://localhost:49486 "DELETE /session/ab71c3289fa3dc265403125f937901f3 HTTP/1.1" 200 0

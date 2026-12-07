@@ -1,10 +1,12 @@
 import logging
+import time
 
 from pages.registration_page import RegistrationPage
 
-logging = logging.getlogger(__name__)
+logger = logging.getLogger(__name__)
 
-VALID_EMAIL = "manuel1121@gmail.com"
+VALID_EMAIL = f"manuel{int(time.time())}@gmail.com"
+#VALID_EMAIL = "manuel1121@gmail.com"
 VALID_PASSWORD = "Manuel12345$"
 INVALID_EMAIL = "manuelgmail.com"
 INVALID_PASSWORD = "Manuel12345"

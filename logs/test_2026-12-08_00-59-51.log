@@ -1,0 +1,471 @@
+2026-12-08 00:59:51,713-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.address`.
+2026-12-08 00:59:51,713-DEBUG-faker.factory-Provider `faker.providers.address` has been localized to `en_US`.
+2026-12-08 00:59:51,729-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.automotive`.
+2026-12-08 00:59:51,729-DEBUG-faker.factory-Provider `faker.providers.automotive` has been localized to `en_US`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.bank`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.barcode`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Provider `faker.providers.barcode` has been localized to `en_US`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.color`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Provider `faker.providers.color` has been localized to `en_US`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.company`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Provider `faker.providers.company` has been localized to `en_US`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.credit_card`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Provider `faker.providers.credit_card` has been localized to `en_US`.
+2026-12-08 00:59:51,732-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.currency`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.currency` has been localized to `en_US`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.date_time`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.date_time` has been localized to `en_US`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.geo`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.geo` has been localized to `en_US`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.internet`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.internet` has been localized to `en_US`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.isbn`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.isbn` has been localized to `en_US`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.job`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Provider `faker.providers.job` has been localized to `en_US`.
+2026-12-08 00:59:51,745-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.lorem`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Provider `faker.providers.lorem` has been localized to `en_US`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.misc`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Provider `faker.providers.misc` has been localized to `en_US`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.passport`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Provider `faker.providers.passport` has been localized to `en_US`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.person`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Provider `faker.providers.person` has been localized to `en_US`.
+2026-12-08 00:59:51,760-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.phone_number`.
+2026-12-08 00:59:51,776-DEBUG-faker.factory-Provider `faker.providers.phone_number` has been localized to `en_US`.
+2026-12-08 00:59:51,776-DEBUG-faker.factory-Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:59:51,776-DEBUG-faker.factory-Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:59:51,776-DEBUG-faker.factory-Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:59:51,776-DEBUG-faker.factory-Looking for locale `en_US` in provider `faker.providers.ssn`.
+2026-12-08 00:59:51,776-DEBUG-faker.factory-Provider `faker.providers.ssn` has been localized to `en_US`.
+2026-12-08 00:59:51,776-DEBUG-faker.factory-Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not used for this provider.
+2026-12-08 00:59:51,776-INFO-conftest-Start browser
+2026-12-08 00:59:51,840-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:49187
+2026-12-08 00:59:52,111-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session HTTP/1.1" 200 0
+2026-12-08 00:59:52,111-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/timeouts HTTP/1.1" 200 0
+2026-12-08 00:59:52,142-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/window/maximize HTTP/1.1" 200 0
+2026-12-08 00:59:52,814-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/url HTTP/1.1" 200 0
+2026-12-08 00:59:52,814-INFO-pages.login_page-Opening Login form
+2026-12-08 00:59:52,814-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:52,828-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:52,828-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.2")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:52,905-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.2/click HTTP/1.1" 200 0
+2026-12-08 00:59:52,905-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-08 00:59:52,905-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:52,916-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:52,916-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.9")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:52,941-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.9/clear HTTP/1.1" 200 0
+2026-12-08 00:59:52,941-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:52,942-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:52,942-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.9")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:52,991-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.9/value HTTP/1.1" 200 0
+2026-12-08 00:59:52,991-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-12-08 00:59:52,991-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:52,996-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:52,996-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:53,013-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.12/clear HTTP/1.1" 200 0
+2026-12-08 00:59:53,013-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:53,017-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:53,017-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:53,045-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.12/value HTTP/1.1" 200 0
+2026-12-08 00:59:53,045-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-08 00:59:53,045-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=button[name='login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:53,059-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:53,059-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.14")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:53,114-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.14/click HTTP/1.1" 200 0
+2026-12-08 00:59:53,114-INFO-pages.base_page-Click on ('css selector', "button[name='login']")
+2026-12-08 00:59:53,121-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=[href='/contacts'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:53,875-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:53,875-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.17")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:53,903-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.17/click HTTP/1.1" 200 0
+2026-12-08 00:59:53,903-INFO-pages.base_page-Click on ('css selector', "[href='/contacts']")
+2026-12-08 00:59:53,908-DEBUG-urllib3.connectionpool-http://localhost:49187 "GET /session/57608508c2174b464eccaa0e87ad9340/url HTTP/1.1" 200 0
+2026-12-08 00:59:54,909-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:54,914-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/elements HTTP/1.1" 200 0
+2026-12-08 00:59:54,916-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:54,919-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/elements HTTP/1.1" 200 0
+2026-12-08 00:59:54,920-INFO-tests.test_remove_contact-test_remove_contact
+2026-12-08 00:59:54,920-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=[href='/contacts'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:54,920-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:54,920-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.17")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:54,944-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.17/click HTTP/1.1" 200 0
+2026-12-08 00:59:54,944-INFO-pages.base_page-Click on ('css selector', "[href='/contacts']")
+2026-12-08 00:59:54,946-DEBUG-urllib3.connectionpool-http://localhost:49187 "GET /session/57608508c2174b464eccaa0e87ad9340/url HTTP/1.1" 200 0
+2026-12-08 00:59:55,947-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:55,952-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/elements HTTP/1.1" 200 0
+2026-12-08 00:59:55,952-INFO-tests.test_remove_contact-Contacts before delete: 24
+2026-12-08 00:59:55,952-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:55,956-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/elements HTTP/1.1" 200 0
+2026-12-08 00:59:55,956-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.129")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:55,982-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.129/click HTTP/1.1" 200 0
+2026-12-08 00:59:55,983-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:55,989-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element HTTP/1.1" 200 0
+2026-12-08 00:59:55,989-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="57608508c2174b464eccaa0e87ad9340", element="f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.154")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:56,010-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/element/f.8ED2B560D90979CD18B36E789ECBF504.d.1A111CFE4EEB3A90D1E07009B71831CF.e.154/click HTTP/1.1" 200 0
+2026-12-08 00:59:56,010-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 00:59:57,013-INFO-pages.base_page-Removing current contact
+2026-12-08 00:59:57,013-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="57608508c2174b464eccaa0e87ad9340")>
+2026-12-08 00:59:57,015-DEBUG-urllib3.connectionpool-http://localhost:49187 "POST /session/57608508c2174b464eccaa0e87ad9340/elements HTTP/1.1" 200 0
+2026-12-08 00:59:57,015-INFO-tests.test_remove_contact-Contacts after delete: 23
+2026-12-08 00:59:57,015-INFO-conftest-End browser
+2026-12-08 00:59:57,047-DEBUG-urllib3.connectionpool-http://localhost:49187 "DELETE /session/57608508c2174b464eccaa0e87ad9340 HTTP/1.1" 200 0
+2026-12-08 00:59:59,134-INFO-conftest-Start browser
+2026-12-08 00:59:59,197-DEBUG-urllib3.connectionpool-Starting new HTTP connection (1): localhost:65099
+2026-12-08 00:59:59,456-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session HTTP/1.1" 200 0
+2026-12-08 00:59:59,458-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/timeouts HTTP/1.1" 200 0
+2026-12-08 00:59:59,480-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/window/maximize HTTP/1.1" 200 0
+2026-12-08 01:00:00,057-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/url HTTP/1.1" 200 0
+2026-12-08 01:00:00,057-INFO-pages.login_page-Opening Login form
+2026-12-08 01:00:00,057-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=a[href='/login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,084-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:00,084-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.2")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,165-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.2/click HTTP/1.1" 200 0
+2026-12-08 01:00:00,165-INFO-pages.base_page-Click on ('css selector', "a[href='/login']")
+2026-12-08 01:00:00,165-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,173-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:00,173-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.9")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,187-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.9/clear HTTP/1.1" 200 0
+2026-12-08 01:00:00,187-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='email'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,194-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:00,194-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.9")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,239-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.9/value HTTP/1.1" 200 0
+2026-12-08 01:00:00,239-INFO-pages.base_page-Fill ('css selector', "input[name='email']") with manuel@gmail.com
+2026-12-08 01:00:00,239-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,243-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:00,243-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,258-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.12/clear HTTP/1.1" 200 0
+2026-12-08 01:00:00,258-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=input[name='password'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,262-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:00,262-DEBUG-utils.selenium_listener-Driver change_value_of: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.12")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,293-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.12/value HTTP/1.1" 200 0
+2026-12-08 01:00:00,293-INFO-pages.base_page-Fill ('css selector', "input[name='password']") with Manuel12345$
+2026-12-08 01:00:00,293-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=button[name='login'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,299-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:00,299-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.14")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:00,332-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.14/click HTTP/1.1" 200 0
+2026-12-08 01:00:00,332-INFO-pages.base_page-Click on ('css selector', "button[name='login']")
+2026-12-08 01:00:00,332-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=[href='/contacts'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:01,038-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:01,038-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.17")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:01,067-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.17/click HTTP/1.1" 200 0
+2026-12-08 01:00:01,067-INFO-pages.base_page-Click on ('css selector', "[href='/contacts']")
+2026-12-08 01:00:01,071-DEBUG-urllib3.connectionpool-http://localhost:65099 "GET /session/dc756b8921bf485cbe86f6ab478af5ca/url HTTP/1.1" 200 0
+2026-12-08 01:00:02,071-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:02,080-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:02,080-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:02,083-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:02,084-DEBUG-utils.selenium_listener-Driver find: by=css selector, value=[href='/contacts'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:02,086-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:02,086-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.17")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:02,108-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.17/click HTTP/1.1" 200 0
+2026-12-08 01:00:02,108-INFO-pages.base_page-Click on ('css selector', "[href='/contacts']")
+2026-12-08 01:00:02,111-DEBUG-urllib3.connectionpool-http://localhost:65099 "GET /session/dc756b8921bf485cbe86f6ab478af5ca/url HTTP/1.1" 200 0
+2026-12-08 01:00:03,112-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:03,116-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:03,116-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:03,120-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:03,120-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:03,147-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:03,147-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:03,153-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:03,153-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.148")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:03,175-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.148/click HTTP/1.1" 200 0
+2026-12-08 01:00:03,175-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:04,178-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:04,178-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:04,178-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:04,178-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:04,178-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:04,178-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:04,178-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:04,207-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:04,207-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:04,207-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:04,207-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.150")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:04,231-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.150/click HTTP/1.1" 200 0
+2026-12-08 01:00:04,231-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:05,235-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:05,235-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:05,235-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:05,248-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:05,248-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:05,248-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:05,248-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:05,275-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:05,275-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:05,280-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:05,280-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.152")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:05,299-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.152/click HTTP/1.1" 200 0
+2026-12-08 01:00:05,299-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:06,302-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:06,302-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:06,302-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:06,303-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:06,303-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:06,303-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:06,303-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:06,331-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:06,331-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:06,337-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:06,337-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.154")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:06,356-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.154/click HTTP/1.1" 200 0
+2026-12-08 01:00:06,356-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:07,359-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:07,359-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:07,359-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:07,359-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:07,359-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:07,359-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:07,359-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:07,388-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:07,388-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:07,394-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:07,394-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.156")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:07,413-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.156/click HTTP/1.1" 200 0
+2026-12-08 01:00:07,413-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:08,417-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:08,417-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:08,417-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:08,420-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:08,420-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:08,420-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:08,420-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:08,445-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:08,445-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:08,451-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:08,451-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.158")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:08,470-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.158/click HTTP/1.1" 200 0
+2026-12-08 01:00:08,470-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:09,474-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:09,474-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:09,474-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:09,474-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:09,474-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:09,474-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:09,474-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:09,505-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:09,505-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:09,510-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:09,510-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.160")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:09,529-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.160/click HTTP/1.1" 200 0
+2026-12-08 01:00:09,529-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:10,533-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:10,533-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:10,533-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:10,555-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:10,555-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:10,555-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:10,555-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:10,580-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:10,580-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:10,587-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:10,587-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.161")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:10,606-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.161/click HTTP/1.1" 200 0
+2026-12-08 01:00:10,606-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:11,610-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:11,610-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:11,610-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:11,614-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:11,614-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:11,618-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:11,618-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:11,641-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:11,641-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:11,648-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:11,648-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.163")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:11,666-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.163/click HTTP/1.1" 200 0
+2026-12-08 01:00:11,666-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:12,672-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:12,672-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:12,672-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:12,676-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:12,676-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:12,676-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:12,676-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:12,703-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:12,703-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:12,711-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:12,711-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.165")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:12,735-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.165/click HTTP/1.1" 200 0
+2026-12-08 01:00:12,735-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:13,740-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:13,740-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:13,740-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:13,741-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:13,741-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:13,741-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:13,741-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:13,768-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:13,768-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:13,774-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:13,774-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.167")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:13,792-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.167/click HTTP/1.1" 200 0
+2026-12-08 01:00:13,792-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:14,796-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:14,796-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:14,796-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:14,814-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:14,814-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:14,819-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:14,819-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:14,843-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:14,843-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:14,843-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:14,843-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.169")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:14,867-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.169/click HTTP/1.1" 200 0
+2026-12-08 01:00:14,867-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:15,874-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:15,874-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:15,874-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:15,874-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:15,874-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:15,874-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:15,874-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:15,902-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:15,902-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:15,908-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:15,908-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.171")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:15,927-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.171/click HTTP/1.1" 200 0
+2026-12-08 01:00:15,927-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:16,931-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:16,931-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:16,931-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:16,931-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:16,931-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:16,931-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:16,931-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:16,959-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:16,959-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:16,959-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:16,959-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.173")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:16,983-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.173/click HTTP/1.1" 200 0
+2026-12-08 01:00:16,983-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:17,986-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:17,986-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:17,986-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:17,986-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:17,986-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:17,986-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:17,986-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:18,013-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:18,013-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:18,019-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:18,019-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.175")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:18,038-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.175/click HTTP/1.1" 200 0
+2026-12-08 01:00:18,038-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:19,041-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:19,041-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:19,041-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:19,041-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:19,041-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:19,041-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:19,041-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:19,069-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:19,069-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:19,075-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:19,075-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.177")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:19,093-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.177/click HTTP/1.1" 200 0
+2026-12-08 01:00:19,093-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:20,097-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:20,097-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:20,097-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:20,097-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:20,097-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:20,097-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:20,097-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:20,129-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:20,129-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:20,133-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:20,133-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.179")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:20,154-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.179/click HTTP/1.1" 200 0
+2026-12-08 01:00:20,154-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:21,155-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:21,155-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:21,155-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:21,155-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:21,155-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:21,155-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:21,155-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:21,184-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:21,184-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:21,189-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:21,189-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.181")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:21,207-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.181/click HTTP/1.1" 200 0
+2026-12-08 01:00:21,207-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:22,211-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:22,211-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:22,211-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:22,211-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:22,211-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:22,211-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:22,211-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:22,239-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:22,239-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:22,245-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:22,245-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.183")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:22,263-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.183/click HTTP/1.1" 200 0
+2026-12-08 01:00:22,263-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:23,267-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:23,267-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:23,267-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:23,267-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:23,267-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:23,274-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:23,274-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:23,298-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:23,298-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:23,298-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:23,298-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.185")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:23,323-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.185/click HTTP/1.1" 200 0
+2026-12-08 01:00:23,323-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:24,324-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:24,324-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:24,324-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:24,324-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:24,324-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:24,324-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:24,324-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:24,353-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:24,353-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:24,358-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:24,358-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.187")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:24,377-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.187/click HTTP/1.1" 200 0
+2026-12-08 01:00:24,377-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:25,379-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:25,379-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:25,379-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:25,379-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:25,379-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:25,379-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:25,379-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:25,406-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:25,406-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:25,406-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:25,406-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.189")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:25,431-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.189/click HTTP/1.1" 200 0
+2026-12-08 01:00:25,431-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:26,435-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:26,435-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:26,435-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:26,449-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:26,449-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:26,449-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:26,449-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:26,474-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.125/click HTTP/1.1" 200 0
+2026-12-08 01:00:26,474-DEBUG-utils.selenium_listener-Driver find: by=xpath, value=//button[.='Remove'], driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:26,480-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element HTTP/1.1" 200 0
+2026-12-08 01:00:26,480-DEBUG-utils.selenium_listener-Driver click: element=<selenium.webdriver.remote.webelement.WebElement (session="dc756b8921bf485cbe86f6ab478af5ca", element="f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.191")>, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:26,500-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/element/f.913FF6DC4016006FD2E10664DD87D771.d.B54172B2E89FDDBA9657C7CE3231871D.e.191/click HTTP/1.1" 200 0
+2026-12-08 01:00:26,500-INFO-pages.base_page-Click on ('xpath', "//button[.='Remove']")
+2026-12-08 01:00:27,503-INFO-pages.base_page-Removing current contact
+2026-12-08 01:00:27,503-INFO-pages.base_page-Removing all contacts
+2026-12-08 01:00:27,503-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:37,523-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:37,523-DEBUG-utils.selenium_listener-Driver find: by=class name, value=contact-item_card__2SOIM, driver=<selenium.webdriver.chrome.webdriver.WebDriver (session="dc756b8921bf485cbe86f6ab478af5ca")>
+2026-12-08 01:00:47,584-DEBUG-urllib3.connectionpool-http://localhost:65099 "POST /session/dc756b8921bf485cbe86f6ab478af5ca/elements HTTP/1.1" 200 0
+2026-12-08 01:00:47,584-INFO-conftest-End browser
+2026-12-08 01:00:47,636-DEBUG-urllib3.connectionpool-http://localhost:65099 "DELETE /session/dc756b8921bf485cbe86f6ab478af5ca HTTP/1.1" 200 0

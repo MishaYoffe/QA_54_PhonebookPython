@@ -3,7 +3,7 @@ import time
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.wait import WebDriverWait
-from pages.base_page import BasePage
+from pages.base_page import BasePage, logger
 
 
 class ContactsPage(BasePage):
@@ -68,9 +68,15 @@ class ContactsPage(BasePage):
         first_card = cards[0]
         first_card.click()
 
+    #def remove_all_contacts(self):
+        #while self.get_contact_cards_number() > 0:
+            #self.open_first_contact()
+            #logger.info(f"Removing all contacts")
+
     def remove_all_contacts(self):
         while self.get_contact_cards_number() > 0:
             self.open_first_contact()
+            self.remove_current_contact()
             logger.info(f"Removing all contacts")
 
     def set_edit_mode(self, locator, value):
